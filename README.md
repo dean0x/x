@@ -16,6 +16,8 @@ Each site is one static page, built with Vite, React and TypeScript.
 The sites share the components and the styles in `packages/shared`.
 The content of each site is in its `src/data.ts`.
 
+`sites/illustration-review` is also in the workspace. `pnpm build` builds it, but the deploy workflow does not publish it.
+
 ## Usage
 
 This repository uses [pnpm](https://pnpm.io/) workspaces.
